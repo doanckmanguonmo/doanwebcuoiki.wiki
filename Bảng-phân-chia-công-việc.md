@@ -3,4 +3,8 @@
 * Nhóm thực hiện : 
 - Đặng Thạch Thảo
 - Hoàng Thị Ngọc Yến
-- Nguyễn 
+- Nguyễn Văn Thắng
+- Nguyễn Tú Tú
+
+--CÔNG VIỆC--
+
